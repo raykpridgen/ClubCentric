@@ -4,14 +4,6 @@
 
 ClubCentric is a full-stack web application designed to streamline collaboration between campus clubs and organizations. The platform enables club organizers to manage events, calendars, documents, and memberships while facilitating inter-club collaboration and event planning.
 
-## Roles
-
-- **Lead Architect:** ArthurHenrique Ferreira  
-- **Project Organizer:** Lauren Harman  
-- **User Interface Designer:** Liam McLoughlin  
-- **Quality Assurance Lead:** Marcos Carvajal  
-- **(Unofficial) Backend Developer:** Raymond Pridgen 
-
 **Main User Story:**
 
 > I am a club president, and I want to schedule and plan an event with another club president, so that we can promote inter-club collaboration easier.
